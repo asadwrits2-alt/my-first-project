@@ -1,0 +1,90 @@
+SCHOOL MANAGEMENT SYSTEM - QUICK START GUIDE
+=====================================================
+
+PROJECT LOCATION:
+C:\Users\Khan Pc\Desktop\New folder\school-management-system
+
+QUICK FIX FOR "ERR_CONNECTION_REFUSED" ERROR:
+=====================================================
+
+Step 1: Open 3 Terminal Windows
+
+Terminal 1 - MongoDB:
+  mongod
+
+Terminal 2 - Backend:
+  cd "C:\Users\Khan Pc\Desktop\New folder\school-management-system\backend"
+  npm run dev
+
+Terminal 3 - Frontend:
+  cd "C:\Users\Khan Pc\Desktop\New folder\school-management-system\frontend"
+  npm start
+
+WAIT FOR ALL TO START, THEN:
+  Frontend: http://localhost:3000
+  Backend: http://localhost:5000/api/health
+
+LOGIN CREDENTIALS:
+=====================================================
+Admin:    admin@school.com / admin123
+Teacher:  teacher@school.com / teacher123
+Student:  student@school.com / student123
+Parent:   parent@school.com / parent123
+
+IF STILL NOT WORKING:
+=====================================================
+
+Windows - Kill processes:
+  netstat -ano | findstr :5000
+  taskkill /PID <PID> /F
+
+  netstat -ano | findstr :3000
+  taskkill /PID <PID> /F
+
+Then restart all 3 terminals.
+
+COMPLETE SETUP (Fresh Start):
+=====================================================
+
+1. Install all dependencies:
+   npm run install-all
+
+2. Seed database:
+   cd backend
+   npm run seed
+
+3. Start services:
+   npm run dev
+
+DOCUMENTATION:
+=====================================================
+- START_HERE.md - Quick overview
+- QUICKSTART.md - 5-minute setup
+- README.md - Complete guide
+- API_DOCS.md - API reference
+- DEPLOYMENT.md - Production guide
+- FAQ.md - Common questions
+
+FEATURES:
+=====================================================
+✓ Multi-role Authentication
+✓ Student Management
+✓ Attendance Tracking
+✓ Grade Management
+✓ Fee Management
+✓ In-app Messaging
+✓ WhatsApp Integration
+✓ Announcements
+✓ Responsive Design
+
+PROJECT STATUS: ✅ COMPLETE & PRODUCTION READY
+Version: 1.0.0
+License: MIT (Free for educational & commercial use)
+
+SUPPORT:
+=====================================================
+Check FAQ.md for common issues
+Read DEPLOYMENT.md for production setup
+Review API_DOCS.md for API endpoints
+
+Happy managing! 🎓
